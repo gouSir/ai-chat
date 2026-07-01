@@ -1,0 +1,79 @@
+/* ===== 全局重置 ===== */
+*,
+*::before,
+*::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* ===== CSS 变量 — 亮色主题（默认）===== */
+:root {
+  --bg-primary: #ffffff;
+  --bg-secondary: #f5f5f5;
+  --bg-sidebar: #f0f2f5;
+  --text-primary: #333333;
+  --text-secondary: #999999;
+  --border-color: #dddddd;
+  --accent: #4a90d9;
+  --accent-hover: #3a7bc8;
+  --user-bubble-bg: #4a90d9;
+  --user-bubble-text: #ffffff;
+  --ai-bubble-bg: #ffffff;
+  --ai-bubble-text: #333333;
+  --code-bg: #f4f4f4;
+  --scrollbar-thumb: #ccc;
+  --scrollbar-track: transparent;
+}
+
+/* ===== CSS 变量 — 暗色主题 ===== */
+html.dark {
+  --bg-primary: #1a1a2e;
+  --bg-secondary: #16213e;
+  --bg-sidebar: #0f3460;
+  --text-primary: #e0e0e0;
+  --text-secondary: #888888;
+  --border-color: #2a2a4a;
+  --accent: #6db3f2;
+  --accent-hover: #5a9edc;
+  --user-bubble-bg: #6db3f2;
+  --user-bubble-text: #1a1a2e;
+  --ai-bubble-bg: #2a2a4a;
+  --ai-bubble-text: #e0e0e0;
+  --code-bg: #1e1e2e;
+  --scrollbar-thumb: #555;
+  --scrollbar-track: transparent;
+}
+
+/* ===== 全局样式 ===== */
+html, body {
+  height: 100%;
+}
+body {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC',
+    'Microsoft YaHei', sans-serif;
+  background: var(--bg-secondary);
+  color: var(--text-primary);
+  transition: background 0.3s, color 0.3s;
+}
+
+/* 滚动条美化 */
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: var(--scrollbar-track);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--scrollbar-thumb);
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--text-secondary);
+}
+
+/* 选中颜色 */
+::selection {
+  background: var(--accent);
+  color: #fff;
+}
